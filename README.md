@@ -1,14 +1,22 @@
 <h1 align="center">Hi 👋, I'm Yuge Xu</h1>
-<h3 align="center">Master’s Student @ Cornell Tech | Passionate about AI for Healthcare & Medical Image Analysis 🩺</h3>
+<h3 align="center">AI Engineer | Building Agentic AI Systems with Claude, MCP & Multi-Agent Architectures | M.S. @ Cornell Tech</h3>
 
 ---
 
 ### 🚀 About Me  
-- 🎓 Pursuing **M.S. in Information Science** at [Cornell Tech](https://tech.cornell.edu/)  
-- 💡 Passionate about **Medical Image Analysis**, **AI for Healthcare**, and **Intelligent Systems**  
-- 🛠️ Skilled in **Python | Java | SQL**, with experience in **Machine Learning, Deep Learning, and NLP**  
-- 📚 Exploring **LangChain4J** for advanced AI-powered applications  
+- 🎓 Pursuing **M.S. in Applied Information Systems** at [Cornell Tech](https://tech.cornell.edu/), B.S. in Computer Science from Kean University (GPA 3.89/4.0, Rank 2/116)
+- 🤖 Currently an **AI Engineer Intern @ Cater AI**, building autonomous agents on Anthropic's Managed Agents (Claude)
+- 🔬 Previously an **MLE Researcher @ Cornell Tech PAC Lab**, working on gaze-estimation pipelines
+- 💡 Focused on **agentic AI systems**, **multi-agent orchestration**, **RAG**, and **production-ready LLM pipelines**
 - 📫 Reach me at **yx692@cornell.edu**
+
+---
+
+### 🧠 What I'm Building
+
+At **Cater AI**, I shipped an autonomous 7-skill agent built on Anthropic's Managed Agents (Claude Sonnet) that automates end-to-end market analysis, orchestrating tool calls via MCP inside a sandboxed execution harness on Cloud Run. By delegating clustering to an isolated sub-agent (Claude Haiku), I cut token usage per search by **~55%** and latency by **~46%** — keeping the main agent's context lean while letting it operate purely on compact sub-agent reports.
+
+Outside of work, I build systems that connect research to deployment — from a RAG pipeline over 5+ years of SEC filings, to a U-Net segmentation model for biomedical imaging that cut GPU memory usage by 70%+.
 
 ---
 
@@ -21,83 +29,52 @@
 
 ---
 
-### 🛠️ Languages & Tools  
+### 🛠️ Technical Skills
 
-<table>
-  <tr align="center">
-    <td>
-      <a href="https://www.python.org" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
-      </a>
-      <br>Python
-    </td>
-    <td>
-      <a href="https://www.java.com" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/>
-      </a>
-      <br>Java
-    </td>
-    <td>
-      <a href="https://www.mysql.com/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/>
-      </a>
-      <br>MySQL
-    </td>
-    <td>
-      <a href="https://git-scm.com/" target="_blank">
-        <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/>
-      </a>
-      <br>Git
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://pytorch.org/" target="_blank">
-        <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40" height="40"/>
-      </a>
-      <br>PyTorch
-    </td>
-    <td>
-      <a href="https://www.tensorflow.org" target="_blank">
-        <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40" height="40"/>
-      </a>
-      <br>TensorFlow
-    </td>
-    <td>
-      <a href="https://keras.io/" target="_blank">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg" width="40" height="40"/>
-      </a>
-      <br>Keras
-    </td>
-    <td>
-      <a href="https://scikit-learn.org/" target="_blank">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40"/>
-      </a>
-      <br>Scikit-Learn
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://www.nltk.org/" target="_blank">
-        <img src="https://img.shields.io/badge/NLTK-Natural%20Language%20Toolkit-green" width="40" height="40"/>
-      </a>
-      <br>NLTK
-    </td>
-    <td>
-      <a href="https://github.com/langchain4j/langchain4j" target="_blank">
-        <img src="https://avatars.githubusercontent.com/u/139895814?s=200&v=4" width="40" height="40"/>
-      </a>
-      <br>LangChain4J
-    </td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
+**LLM & Agentic AI**  
+![Claude](https://img.shields.io/badge/-Claude%20Managed%20Agents-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Anthropic SDK](https://img.shields.io/badge/-Anthropic%20SDK-D97757?style=flat-square)
+![MCP](https://img.shields.io/badge/-MCP-6E56CF?style=flat-square)
+![Multi-Agent Systems](https://img.shields.io/badge/-Multi--Agent%20Systems-6E56CF?style=flat-square)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square)
+![RAG](https://img.shields.io/badge/-RAG-6E56CF?style=flat-square)
+![Agent Harness Design](https://img.shields.io/badge/-Agent%20Harness%20Design-6E56CF?style=flat-square)
+![Sandboxed Execution](https://img.shields.io/badge/-Sandboxed%20Execution-6E56CF?style=flat-square)
+![Mem0](https://img.shields.io/badge/-Mem0-6E56CF?style=flat-square)
+![Vector DBs](https://img.shields.io/badge/-Vector%20DBs-6E56CF?style=flat-square)
+
+**Machine Learning & Deep Learning**  
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/-Hugging%20Face%20Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![CNN](https://img.shields.io/badge/-CNN-6E56CF?style=flat-square)
+![GAN](https://img.shields.io/badge/-GAN-6E56CF?style=flat-square)
+![Model Pruning](https://img.shields.io/badge/-Model%20Pruning-6E56CF?style=flat-square)
+
+**Backend & Infra**  
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS%20(EC2%2C%20ECR%2C%20S3)-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+
+**Languages**  
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+---
+
+
+### 📚 Currently Exploring
+- Cost/latency tradeoffs in multi-agent orchestration (sub-agent delegation, context compression)
+- Anthropic's MCP ecosystem and agent harness design patterns
+- Vector DB retrieval strategies for large-scale RAG systems
 
 ---
-### ✨ Let's build AI that transforms the world! ✨
 
-<p align="center">
-  <img src="https://alumni.cornell.edu/cornellians/wp-content/uploads/sites/2/2025/02/220504_17-55-28_MV3_2287-Edit-photo-by-Max-Touhey-5-B.jpg" alt="Cornell Tech Campus" width="500"/>
-  <br><sub>Photo by Max Touhey / Cornell Alumni</sub>
-</p>
+### 🎯 Open to Full-Time AI Engineer / Agentic AI Roles (2027 grad)
+Interested in discussing agent architecture, LLM infra, or MCP tooling? Feel free to reach out — **yx692@cornell.edu**
