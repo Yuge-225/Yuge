@@ -14,9 +14,7 @@
 
 ### 🧠 What I'm Building
 
-At **Cater AI**, I shipped an autonomous 7-skill agent built on Anthropic's Managed Agents (Claude Sonnet) that automates end-to-end market analysis, orchestrating tool calls via MCP inside a sandboxed execution harness on Cloud Run. By delegating clustering to an isolated sub-agent (Claude Haiku), I cut token usage per search by **~55%** and latency by **~46%** — keeping the main agent's context lean while letting it operate purely on compact sub-agent reports.
-
-Outside of work, I build systems that connect research to deployment — from a RAG pipeline over 5+ years of SEC filings, to a U-Net segmentation model for biomedical imaging that cut GPU memory usage by 70%+.
+I'm an AI Engineer pursuing my M.S. in Computer Information Science at Cornell, focused on building production-ready agentic AI systems. My work sits at the intersection of LLM agents, multi-agent orchestration, and applied systems design — I engineer the full stack around models: tool orchestration, sandboxed execution, and persistent memory.
 
 ---
 
